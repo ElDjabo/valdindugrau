@@ -1,0 +1,153 @@
+/* --- ESTILO GERAL DA LOJA --- */
+.shop-grid, #badge-shop-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.shop-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+#badge-shop-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+/* --- CARTÃO DE PRODUTO (REDESENHADO) --- */
+.product-card {
+    background: var(--card-dark);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #3a3a40;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+.product-image-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: var(--background-dark);
+}
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.product-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.product-stock {
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+.product-title {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem 0;
+    color: var(--text-light);
+    font-weight: 600;
+}
+.product-description {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+.product-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--gold);
+}
+.product-card .button {
+    width: auto;
+    padding: 0.7rem 1.5rem;
+}
+.product-card.sold-out::before {
+    content: 'ESGOTADO';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    z-index: 2;
+    border-radius: 0.75rem;
+}
+.product-card.sold-out .buy-item-btn {
+    display: none;
+}
+
+/* --- NOVO ESTILO PARA EMBLEMAS NA LOJA --- */
+.badge-card-loja {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid #3a3a40;
+}
+.badge-card-loja .badge-icon {
+    font-size: 3rem;
+    flex-shrink: 0;
+}
+.badge-card-loja .badge-image-preview {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+.badge-card-loja .badge-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+.badge-card-loja .badge-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+.badge-card-loja .badge-description {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin: 0;
+    flex-grow: 1;
+}
+.badge-card-loja .badge-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.8rem;
+}
+.badge-card-loja .product-price {
+    font-size: 1.3rem;
+}
+.badge-card-loja .button {
+    height: 38px;
+    padding: 0 1.2rem;
+    font-size: 0.9rem;
+    width: auto;
+}

@@ -1,0 +1,84 @@
+:root {
+  --primary-color: #8A2BE2;
+  --primary-color-light: #a955f7;
+  --background-dark: #1A1A1D;
+  --card-dark: #2C2C31;
+  --text-light: #E1E1E6;
+  --text-secondary: #A8A8B3;
+  --red: #e92929;
+  --green: #49aa26;
+  --white: #fff;
+}
+
+.lay-container {
+    background: var(--card-dark);
+    padding: 2.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    margin: 2rem auto;
+    max-width: 700px;
+    border: 1px solid rgba(68, 68, 68, 0.5);
+}
+
+.lay-container h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+    font-size: 2rem;
+}
+
+.lay-container .input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.lay-container input[type="number"] {
+    width: 100%;
+    background-color: var(--background-dark);
+    border: 1px solid #555;
+    color: var(--text-light);
+    padding: 0.8rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 1rem;
+}
+
+.lay-container .actions {
+    margin-top: 2rem;
+}
+
+#lay-results {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #444;
+}
+
+#lay-results h3, #lay-results h4 {
+    margin-bottom: 1rem;
+    color: var(--text-light);
+}
+
+#lay-results p {
+    font-size: 1.1rem;
+    margin: 0.8rem 0;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+#lay-results p > span {
+    font-weight: bold;
+    color: var(--primary-color-light);
+}
+
+.results-divider {
+    border: none;
+    height: 1px;
+    background-color: #444;
+    margin: 1.5rem 0;
+}
+
+.profit-positive {
+    color: var(--green) !important;
+    font-weight: bold;
+}

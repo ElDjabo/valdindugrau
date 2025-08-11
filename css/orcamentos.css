@@ -1,0 +1,21 @@
+.orcamento-container { background: var(--card-dark); padding: 2.5rem; border-radius: 0.75rem; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); margin-top: 2rem; border: 1px solid rgba(68, 68, 68, 0.5); }
+.orcamento-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2.5rem; flex-wrap: wrap; gap: 1rem; }
+.orcamento-header h2 { margin: 0; display: flex; align-items: center; gap: 0.8rem; font-size: 1.8rem; }
+#form-orcamento { display: flex; gap: 1rem; margin-bottom: 2.5rem; flex-wrap: wrap; border-bottom: 1px solid #444; padding-bottom: 2rem; }
+#form-orcamento select, #form-orcamento input[type="number"] { flex: 1; min-width: 200px; padding: 0.8rem 1rem; background: var(--background-dark); border: 1px solid #555; border-radius: .5rem; color: var(--text-light); font-size: 0.95rem; font-family: 'Poppins', sans-serif; }
+#form-orcamento button { width: auto; flex-basis: 200px; flex-grow: 1; height: auto; padding: 0.8rem 1.5rem; font-weight: 600; }
+.lista-orcamentos { display: flex; flex-direction: column; gap: 1.5rem; }
+.orcamento-item { background-color: #36363c; border-radius: 0.5rem; padding: 1.5rem; border-left: 5px solid var(--primary-color); }
+.orcamento-item-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
+.orcamento-info { flex-grow: 1; }
+.orcamento-categoria-nome { font-size: 1.2rem; font-weight: 600; color: var(--text-light); }
+.orcamento-valores { font-size: 1.1rem; color: var(--text-secondary); }
+.orcamento-gasto { color: var(--text-light); font-weight: bold; }
+.orcamento-acoes { display: flex; gap: 1rem; }
+.orcamento-acoes button { background: none; border: none; cursor: pointer; padding: 0; color: var(--text-secondary); font-size: 1rem; transition: color 0.2s; }
+.orcamento-acoes button:hover { color: var(--primary-color-light); }
+.orcamento-acoes .btn-delete:hover { color: var(--red); }
+.progress-bar-container { width: 100%; background-color: var(--background-dark); border-radius: 50px; height: 12px; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.4); }
+.progress-bar { height: 100%; background-color: var(--green); border-radius: 50px; transition: width 0.5s ease-in-out; }
+.progress-bar.warning { background-color: #f9a825; }
+.progress-bar.danger { background-color: var(--red); }

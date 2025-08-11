@@ -1,0 +1,6 @@
+[2025-08-04 08:31:55]
+--- DADOS RECEBIDOS ---
+php://input: {"update_id":367707651,
+"message":{"message_id":10,"from":{"id":7090836468,"is_bot":false,"first_name":"Iron - Hero","language_code":"pt-br"},"chat":{"id":7090836468,"first_name":"Iron - Hero","type":"private"},"date":1754307114,"text":"/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+-----------------------
+

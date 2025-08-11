@@ -1,0 +1,194 @@
+.mercado-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.mercado-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+.mercado-header p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+.mercado-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.mercado-card {
+    background: var(--card-dark);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #3a3a40;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mercado-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.mercado-image-container {
+    width: 100%;
+    background-color: var(--background-dark);
+    overflow: hidden;
+}
+
+.mercado-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.mercado-info {
+    padding: 1rem 1.5rem 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.mercado-title {
+    font-size: 1.2rem;
+    margin: 0 0 0.5rem 0;
+    color: var(--text-light);
+    font-weight: 600;
+}
+
+.mercado-seller {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+.mercado-seller a {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.mercado-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.mercado-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.remove-listing-btn {
+    background-color: var(--red);
+}
+.remove-listing-btn:hover {
+    background-color: #c21a1a;
+}
+
+/* --- ESTILOS PARA O HISTÓRICO DE VENDAS --- */
+.history-section {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid #444;
+}
+
+.history-section .section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.history-item {
+    background-color: var(--background-dark);
+    padding: 1rem 1.5rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    transition: background-color 0.2s;
+}
+
+.history-item:hover {
+    background-color: #333;
+}
+
+.history-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.history-item-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.history-details p {
+    margin: 0;
+    color: var(--text-light);
+}
+
+.history-details .seller-buyer {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.history-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* --- ESTILOS PARA A PAGINAÇÃO --- */
+.history-pagination {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+.pagination-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    background-color: var(--background-dark);
+    border: 1px solid #555;
+    color: var(--text-secondary);
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+.pagination-btn:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white);
+}
+.pagination-btn.active {
+    background-color: var(--primary-color-light);
+    border-color: var(--primary-color-light);
+    color: var(--white);
+    cursor: default;
+}

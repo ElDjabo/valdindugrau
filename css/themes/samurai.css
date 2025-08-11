@@ -1,0 +1,16 @@
+/* Tema Samurai - Exemplo */
+body {
+    background: var(--background-dark) url("https://i.imgur.com/R7TJFmg.jpeg") center/cover fixed !important;
+}
+
+#balance .card.total {
+    background: linear-gradient(45deg, #B22222, #800000) !important; /* Vermelho escuro */
+}
+
+.button {
+    background: #B22222 !important; /* Botões vermelhos */
+}
+
+.button:hover {
+    background: #800000 !important;
+}

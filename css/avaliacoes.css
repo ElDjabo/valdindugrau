@@ -1,0 +1,42 @@
+/* Estilo para a secção de avaliações (quando o utilizador clica no banner) */
+.reviews-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.review-card {
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-left: 4px solid var(--gold);
+}
+.review-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.review-info img {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.review-info span {
+    font-size: 1.1rem;
+}
+.review-actions .button {
+    width: auto;
+    height: 40px;
+    padding: 0 1.5rem;
+    background-color: var(--gold);
+    color: var(--card-dark);
+    font-weight: bold;
+}
+.review-actions .button:hover {
+    background-color: #ffed8a;
+}

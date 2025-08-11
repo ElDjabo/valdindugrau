@@ -1,0 +1,400 @@
+/* GERAL E VARIÁVEIS =================================== */
+:root {
+    --primary-color: #8A2BE2;
+    --primary-color-light: #a955f7;
+    --background-dark: #1A1A1D;
+    --card-dark: #2C2C31;
+    --header-dark: #252528;
+    --text-light: #E1E1E6;
+    --text-secondary: #A8A8B3;
+    --red: #e92929;
+    --green: #49aa26;
+    --white: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background-dark) url("https://botble.com/intro/zelio/assets/imgs/landing-page/background.png") center/cover fixed;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-light);
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+/* LAYOUT GLOBAL DO ADMIN COM SIDEBAR */
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background-color: var(--header-dark);
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s ease, padding 0.3s ease;
+    flex-shrink: 0;
+    border-right: 1px solid #3a3a40;
+}
+
+.sidebar .logo-container {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar .logo-container img {
+    max-width: 140px;
+    transition: max-width 0.3s ease;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.sidebar-menu a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 0.9rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.sidebar-menu a i {
+    margin-right: 1rem;
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+    flex-shrink: 0;
+    transition: margin 0.3s ease;
+}
+
+.sidebar-menu li.menu-header {
+    margin-top: 1rem;
+    padding: 0 1rem .5rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.main-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 260px);
+    transition: width 0.3s ease;
+}
+
+.main-header {
+    background-color: var(--card-dark);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #3a3a40;
+}
+
+.sidebar-toggle {
+    background: transparent;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+    width: auto;
+    height: auto;
+    padding: 0;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.button-logout {
+    background: var(--red);
+    color: var(--white);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.content {
+    padding: 2rem;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.content h2 {
+    margin-top: 0;
+    text-align: left;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* SIDEBAR MINIMIZADO (CORRIGIDO) */
+.sidebar.collapsed {
+    width: 80px;
+    padding: 1.5rem 0.5rem;
+    align-items: center;
+    /* Centraliza os itens */
+}
+
+.sidebar.collapsed .logo-container img {
+    max-width: 40px;
+}
+
+.sidebar.collapsed .sidebar-menu span {
+    display: none;
+}
+
+.sidebar.collapsed .sidebar-menu a {
+    justify-content: center;
+    /* Centraliza o ícone */
+    padding: 0.9rem;
+}
+
+.sidebar.collapsed .sidebar-menu a i {
+    margin-right: 0;
+    font-size: 1.3rem;
+    /* Ícone um pouco maior */
+}
+
+.sidebar.collapsed .sidebar-menu li.menu-header {
+    height: 1px;
+    padding: 0;
+    margin: 1rem 0.5rem;
+    background-color: #444;
+    /* Transforma o texto em uma linha divisória */
+    overflow: hidden;
+    color: transparent;
+    /* Esconde o texto */
+}
+
+.sidebar.collapsed+.main-container {
+    width: calc(100% - 80px);
+}
+
+
+/* CONTEÚDO: CARDS, TABELAS, FORMULÁRIOS, ETC. */
+#balance {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid #3a3a40;
+}
+
+.card h3 {
+    font-weight: 500;
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card p {
+    font-size: 2rem;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+.card.total {
+    background: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-color);
+}
+
+.chart-card {
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid #3a3a40;
+}
+
+.table-container {
+    overflow-x: auto;
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid #3a3a40;
+}
+
+.table-container h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    padding: 1rem 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid #3a3a40;
+}
+
+table thead th {
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    background-color: var(--background-dark);
+}
+
+table tbody tr:hover {
+    background-color: #36363c;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table .actions {
+    text-align: right;
+}
+
+table .actions a {
+    margin-left: 1rem;
+    color: var(--text-secondary);
+    transition: color 0.2s;
+}
+
+table .actions a:hover {
+    color: var(--primary-color-light);
+}
+
+.form-wrapper {
+    background: var(--card-dark);
+    padding: 2.5rem;
+    border-radius: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    border: 1px solid #3a3a40;
+}
+
+.form-wrapper h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.login-form .input-group {
+    margin-bottom: 1.5rem;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.login-form input,
+.login-form textarea,
+.login-form select {
+    width: 100%;
+    background-color: var(--background-dark);
+    border: 1px solid #555;
+    color: var(--text-light);
+    padding: 0.8rem 1rem;
+    border-radius: 0.5rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.login-form .actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.login-form .actions .button,
+.login-form .actions button {
+    flex: 1;
+    height: 50px;
+    text-decoration: none;
+}
+
+.button,
+button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.button.cancel {
+    background-color: var(--red);
+}
+
+a.button {
+    color: white !important;
+}
+
+.pagination {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.pagination a {
+    color: var(--text-secondary);
+    padding: 0.5rem 1rem;
+    margin: 0 0.25rem;
+    border-radius: 5px;
+    text-decoration: none;
+    background-color: var(--background-dark);
+    border: 1px solid #444;
+    transition: all 0.2s;
+}
+
+.pagination a:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-color);
+}
+
+.pagination a.active {
+    background-color: var(--primary-color-light);
+    color: var(--white);
+    border-color: var(--primary-color-light);
+}

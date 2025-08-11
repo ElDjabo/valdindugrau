@@ -1,0 +1,237 @@
+/* --- LAYOUT GERAL DA PÁGINA DE RANKING --- */
+.ranking-page-container {
+    background: var(--card-dark);
+    padding: 2.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    margin-top: 2rem;
+    border: 1px solid rgba(68, 68, 68, 0.5);
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.ranking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.ranking-header h2 {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 2rem;
+}
+
+.ranking-filters {
+    display: flex;
+    gap: 0.5rem;
+    background-color: #1A1A1D;
+    padding: 0.4rem;
+    border-radius: 50px;
+}
+
+.ranking-filters .filter-btn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.ranking-filters .filter-btn.active {
+    background: var(--primary-color);
+    color: var(--white);
+    box-shadow: 0 2px 10px rgba(138, 43, 226, 0.4);
+}
+
+/* --- LISTA DO RANKING (NOVO DESIGN) --- */
+.ranking-list-full {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.ranking-item-full {
+    background-color: #36363c;
+    border-radius: 0.5rem;
+    padding: 1rem 1.5rem;
+    display: grid;
+    grid-template-columns: 50px 1fr auto;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.ranking-item-full::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    background-color: transparent;
+}
+
+.ranking-item-full:nth-child(1)::before {
+    background-color: var(--gold);
+}
+
+.ranking-item-full:nth-child(2)::before {
+    background-color: var(--silver);
+}
+
+.ranking-item-full:nth-child(3)::before {
+    background-color: var(--bronze);
+}
+
+.rank-position {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.rank-user {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-width: 0;
+}
+
+.rank-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--background-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.rank-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rank-avatar i {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+
+.user-name-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-light);
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s;
+    min-width: 0;
+}
+
+.user-name-link span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-name-link:hover {
+    color: var(--primary-color-light);
+}
+
+.user-name-link .badge-icon {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+.rank-balance {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary-color-light);
+    white-space: nowrap;
+}
+
+.no-data-message {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-secondary);
+}
+
+.gold-badge {
+    color: #FFD700;
+}
+
+.dark-badge {
+    color: #E1E1E6;
+}
+
+.rocket-badge {
+    color: #06bee1;
+}
+
+
+/* --- AJUSTES FINAIS PARA TELEMÓVEIS --- */
+@media (max-width: 576px) {
+    .ranking-page-container {
+        padding: 1.5rem 1rem;
+    }
+
+    .ranking-header {
+        flex-direction: column;
+        /* CORREÇÃO AQUI: Alinha o menu de filtros ao centro */
+        align-items: center;
+    }
+
+    .ranking-filters {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 5px;
+        max-width: 100%;
+        /* Garante que não ultrapasse a largura do container */
+    }
+
+    .ranking-filters::-webkit-scrollbar {
+        display: none;
+    }
+
+    .ranking-item-full {
+        grid-template-columns: 40px 1fr auto;
+        gap: 0.8rem;
+        padding: 0.8rem 1rem;
+    }
+
+    .rank-position {
+        font-size: 1.1rem;
+    }
+
+    .rank-user {
+        gap: 0.8rem;
+    }
+
+    .user-name-link {
+        font-size: 1rem;
+    }
+
+    .rank-balance {
+        font-size: 1rem;
+    }
+}

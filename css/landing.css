@@ -1,0 +1,205 @@
+/* --- ESTILO FINAL E "MIRABOLANTE" PARA A LANDING PAGE --- */
+
+:root {
+    --primary-color: #8A2BE2;
+    --primary-color-light: #a955f7;
+    --background-dark: #1A1A1D;
+    --card-dark: #2C2C31;
+    --header-dark: #252528;
+    --text-light: #E1E1E6;
+    --text-secondary: #A8A8B3;
+    --white: #fff;
+}
+
+body {
+    background: var(--background-dark) url("https://botble.com/intro/zelio/assets/imgs/landing-page/background.png") center/cover fixed;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-light);
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- ANIMAÇÕES --- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes floatAnimation {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-in-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- CABEÇALHO --- */
+.landing-header {
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeIn 0.5s ease-out;
+}
+.landing-header .logo img {
+    max-width: 160px;
+}
+.landing-header .nav-buttons {
+    display: flex;
+    gap: 1.5rem;
+}
+.nav-buttons a.button {
+    display: inline-flex; align-items: center; justify-content: center;
+    height: 45px; padding: 0 2rem; font-size: 1rem;
+    font-weight: 600; border-radius: 50px; text-decoration: none;
+    transition: all 0.3s ease; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.nav-buttons a.button-secondary {
+    color: var(--primary-color); background: transparent; border: 2px solid var(--primary-color);
+}
+.nav-buttons a.button-secondary:hover {
+    color: var(--white); background: var(--primary-color);
+    transform: translateY(-3px); box-shadow: 0 8px 15px rgba(138, 43, 226, 0.3);
+}
+.nav-buttons a.button-primary {
+    color: var(--white); background: var(--primary-color); border: 2px solid var(--primary-color);
+}
+.nav-buttons a.button-primary:hover {
+    background: var(--primary-color-light); border-color: var(--primary-color-light);
+    transform: translateY(-3px); box-shadow: 0 8px 15px rgba(169, 85, 247, 0.3);
+}
+
+/* --- SECÇÃO HERO (PRINCIPAL) --- */
+.hero-section {
+    padding: 5rem 0; /* Espaçamento reduzido */
+    display: grid; grid-template-columns: 1.2fr 1fr;
+    align-items: center; gap: 4rem; animation: fadeIn 1s ease-out;
+}
+.hero-text { text-align: left; }
+.hero-text h1 {
+    font-size: 4.2rem; font-weight: 700; line-height: 1.2;
+    background: linear-gradient(90deg, var(--primary-color-light), var(--white));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
+}
+.hero-text p.subtitle {
+    font-size: 1.25rem; color: var(--text-secondary);
+    margin-bottom: 2.5rem; line-height: 1.8;
+}
+.hero-image img {
+    max-width: 100%; border-radius: 1rem;
+    animation: floatAnimation 4s ease-in-out infinite;
+}
+
+/* --- BOTÃO CTA (REDESENHADO) --- */
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    padding: 0 3.5rem;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 50px;
+    border: none;
+    background: linear-gradient(45deg, var(--primary-color), var(--primary-color-light));
+    box-shadow: 0 8px 25px rgba(138, 43, 226, 0.4);
+    transition: all 0.3s ease;
+}
+.cta-button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(169, 85, 247, 0.5);
+    color: var(--white);
+}
+
+/* --- SECÇÃO NOSSOS NÚMEROS --- */
+.stats-section { padding: 4rem 0; background-color: var(--card-dark); }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center; }
+.stat-item h3 { font-size: 2.5rem; color: var(--primary-color-light); margin-bottom: 0.5rem; }
+.stat-item p { font-size: 1.1rem; color: var(--text-secondary); }
+
+/* --- SECÇÃO DE FUNCIONALIDADES --- */
+.features-section { padding: 5rem 0; } /* Espaçamento reduzido */
+.section-title { text-align: center; font-size: 2.8rem; font-weight: 600; margin-bottom: 4rem; }
+.features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.feature-card { background: var(--card-dark); padding: 2.5rem; border-radius: 1rem; text-align: center; border: 1px solid #3a3a40; transition: all 0.3s ease; }
+.feature-card:hover { transform: translateY(-10px); border-color: var(--primary-color); box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); }
+.feature-card .icon { font-size: 3rem; color: var(--primary-color-light); margin-bottom: 1.5rem; transition: transform 0.3s ease; }
+.feature-card:hover .icon { transform: scale(1.1) rotate(-5deg); }
+.feature-card h3 { font-size: 1.5rem; }
+.feature-card p { color: var(--text-secondary); line-height: 1.7; }
+
+/* --- SECÇÃO FAQ --- */
+.faq-section { padding: 5rem 0; } /* Espaçamento reduzido */
+.faq-container { max-width: 800px; margin: 0 auto; }
+.faq-item { background: var(--card-dark); border-radius: 0.5rem; margin-bottom: 1rem; border-left: 3px solid transparent; transition: all 0.3s ease; }
+.faq-item:hover { border-left-color: var(--primary-color); }
+.faq-question { padding: 1.5rem; font-size: 1.2rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+.faq-question::after { content: '\f078'; font-family: 'Font Awesome 6 Free'; font-weight: 900; transition: transform 0.3s ease; }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; padding: 0 1.5rem; color: var(--text-secondary); line-height: 1.7; }
+.faq-item.active .faq-answer { max-height: 200px; padding: 0 1.5rem 1.5rem 1.5rem; }
+.faq-item.active .faq-question::after { transform: rotate(180deg); }
+
+/* --- SECÇÃO CTA FINAL --- */
+.final-cta-section { background: linear-gradient(45deg, var(--primary-color), var(--primary-color-light)); padding: 5rem 1.5rem; margin: 4rem auto; border-radius: 1.5rem; text-align: center; }
+.final-cta-section h2 { font-size: 2.5rem; color: var(--white); }
+.final-cta-section p { font-size: 1.2rem; color: rgba(255,255,255,0.8); margin: 1rem 0 2rem 0; }
+.final-cta-section .cta-button { background: var(--white); color: var(--primary-color); }
+.final-cta-section .cta-button:hover { transform: scale(1.05); }
+
+/* --- RODAPÉ --- */
+footer { border-top: 1px solid #3a3a40; padding: 2rem 0; text-align: center; color: var(--text-secondary); }
+
+/* --- TOAST DE ATIVIDADE --- */
+#activity-toast-container { position: fixed; bottom: 1.5rem; left: 1.5rem; z-index: 1000; }
+.activity-toast {
+    display: flex; align-items: center; gap: 1rem;
+    background-color: var(--card-dark); color: var(--text-light);
+    padding: 1rem 1.5rem; border-radius: 50px; border: 1px solid #444;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transform: translateX(-150%); opacity: 0;
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+.activity-toast.show { transform: translateX(0); opacity: 1; }
+.activity-toast i { color: var(--primary-color-light); font-size: 1.2rem; }
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 992px) {
+    .hero-section {
+        grid-template-columns: 1fr; text-align: center;
+    }
+    .hero-text { text-align: center; }
+    .hero-buttons { justify-content: center; }
+    .hero-image { display: none; }
+}
+@media (max-width: 768px) {
+    .hero-section h1 { font-size: 2.8rem; }
+    .section-title { font-size: 2.2rem; }
+    .landing-header { flex-direction: column; align-items: center; gap: 1.5rem; }
+    .landing-header .nav-buttons { flex-direction: column; align-items: center; width: 100%; max-width: 320px; gap: 1rem; }
+    .nav-buttons a.button { width: 100%; }
+    .final-cta-section { padding: 4rem 1.5rem; margin: 3rem auto; }
+    .final-cta-section h2 { font-size: 2rem; }
+}
+@media (max-width: 500px) {
+    #activity-toast-container {
+        left: 5%; right: 5%;
+        bottom: 1rem;
+        transform: none;
+        width: auto;
+    }
+}

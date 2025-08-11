@@ -1,0 +1,71 @@
+:root {
+    --primary-color: #8A2BE2;
+    --card-dark: #2C2C31;
+    --text-light: #E1E1E6;
+    --text-secondary: #A8A8B3;
+    --green: #49aa26;
+}
+
+.achievements-container {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+}
+
+.page-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 3rem;
+}
+
+.badges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.badge-card {
+    background-color: var(--card-dark);
+    border-radius: 0.75rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s ease;
+
+    /* Estilo verde aplicado a todos os cartões mostrados */
+    border: 2px solid var(--green);
+    box-shadow: 0 0 20px rgba(73, 170, 38, 0.4);
+}
+
+.badge-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.badge-icon {
+    font-size: 4rem;
+    color: var(--green);
+    /* Ícone verde */
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.badge-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--green);
+    /* Título verde */
+}
+
+.badge-description {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}

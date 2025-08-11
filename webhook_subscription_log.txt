@@ -1,0 +1,149 @@
+[2025-08-04 15:37:13] Webhook recebido: {"resource":"120991319896","topic":"payment"}
+[2025-08-04 15:37:13] Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120991319896"},"date_created":"2025-08-04T18:37:12Z","id":123466589669,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 15:37:13] AVISO: Pagamento 120991319896 não foi aprovado. Status: pending
+[2025-08-04 15:37:52] Webhook recebido: {"resource":"120991319896","topic":"payment"}
+[2025-08-04 15:37:52] Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120991319896"},"date_created":"2025-08-04T18:37:12Z","id":123466678501,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 15:37:52] Pagamento 120991319896 APROVADO.
+[2025-08-04 15:37:52] BD: Assinatura 6 marcada como ATIVA.
+[2025-08-04 15:37:52] Tentando criar link para o grupo -1002741164645 para o utilizador 4
+[2025-08-04 15:37:53] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 15:37:54] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-04 15:43:30] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120993221002"},"date_created":"2025-08-04T18:43:29Z","id":123466824311,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 15:43:30] -> Webhook recebido: {"resource":"120993221002","topic":"payment"}
+[2025-08-04 15:43:31] AVISO: Pagamento 120993221002 não foi aprovado. Status: pending
+[2025-08-04 15:44:39] -> Webhook recebido: {"resource":"120993221002","topic":"payment"}
+[2025-08-04 15:44:39] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120993221002"},"date_created":"2025-08-04T18:43:29Z","id":123548427608,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 15:44:40] Pagamento 120993221002 APROVADO.
+[2025-08-04 15:44:40] BD: Assinatura 7 marcada como ATIVA.
+[2025-08-04 15:44:40] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-04 15:44:40] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 15:44:41] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-04 15:46:30] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120990719436"},"date_created":"2025-08-04T18:26:11Z","id":123466887561,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 15:46:30] Pagamento 120990719436 APROVADO.
+[2025-08-04 15:46:30] BD: Assinatura 5 marcada como ATIVA.
+[2025-08-04 15:46:30] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-04 15:46:31] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 15:46:32] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-04 15:46:44] -> Webhook recebido: {"resource":"120990719436","topic":"payment"}
+[2025-08-04 15:47:01] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120993193404"},"date_created":"2025-08-04T18:47:00Z","id":123548449106,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 15:47:01] -> Webhook recebido: {"resource":"120993193404","topic":"payment"}
+[2025-08-04 15:47:01] AVISO: Pagamento 120993193404 não foi aprovado. Status: pending
+[2025-08-04 16:16:30] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120478309585"},"date_created":"2025-08-04T19:16:29Z","id":123549342020,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:16:30] -> Webhook recebido: {"resource":"120478309585","topic":"payment"}
+[2025-08-04 16:16:31] AVISO: Pagamento 120478309585 não foi aprovado. Status: pending
+[2025-08-04 16:17:23] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120478309585"},"date_created":"2025-08-04T19:16:29Z","id":123467719433,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:17:23] -> Webhook recebido: {"resource":"120478309585","topic":"payment"}
+[2025-08-04 16:17:24] Pagamento 120478309585 APROVADO.
+[2025-08-04 16:17:24] BD: Assinatura 9 marcada como ATIVA.
+[2025-08-04 16:17:24] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-04 16:17:25] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 16:17:26] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-04 16:39:31] -> Webhook recebido: {"resource":"120999368934","topic":"payment"}
+[2025-08-04 16:39:31] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120999368934"},"date_created":"2025-08-04T19:39:30Z","id":123549847674,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:32] AVISO: Pagamento 120999368934 não foi aprovado. Status: pending
+[2025-08-04 16:39:32] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120998683674"},"date_created":"2025-08-04T19:39:31Z","id":123549879418,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:32] -> Webhook recebido: {"resource":"120998683674","topic":"payment"}
+[2025-08-04 16:39:33] AVISO: Pagamento 120998683674 não foi aprovado. Status: pending
+[2025-08-04 16:39:33] -> Webhook recebido: {"resource":"120999676624","topic":"payment"}
+[2025-08-04 16:39:33] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120999676624"},"date_created":"2025-08-04T19:39:33Z","id":123468267377,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:34] AVISO: Pagamento 120999676624 não foi aprovado. Status: pending
+[2025-08-04 16:39:34] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120480729563"},"date_created":"2025-08-04T19:39:34Z","id":123468338203,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:34] -> Webhook recebido: {"resource":"120480729563","topic":"payment"}
+[2025-08-04 16:39:35] AVISO: Pagamento 120480729563 não foi aprovado. Status: pending
+[2025-08-04 16:39:36] -> Webhook recebido: {"resource":"120480729569","topic":"payment"}
+[2025-08-04 16:39:36] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120480729569"},"date_created":"2025-08-04T19:39:35Z","id":123549899056,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:36] AVISO: Pagamento 120480729569 não foi aprovado. Status: pending
+[2025-08-04 16:39:37] -> Webhook recebido: {"resource":"120481009351","topic":"payment"}
+[2025-08-04 16:39:37] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120481009351"},"date_created":"2025-08-04T19:39:36Z","id":123549859498,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:37] AVISO: Pagamento 120481009351 não foi aprovado. Status: pending
+[2025-08-04 16:39:38] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120480729571"},"date_created":"2025-08-04T19:39:37Z","id":123549865616,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:38] -> Webhook recebido: {"resource":"120480729571","topic":"payment"}
+[2025-08-04 16:39:38] AVISO: Pagamento 120480729571 não foi aprovado. Status: pending
+[2025-08-04 16:39:39] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120999396966"},"date_created":"2025-08-04T19:39:38Z","id":123549895254,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:39:39] -> Webhook recebido: {"resource":"120999396966","topic":"payment"}
+[2025-08-04 16:39:39] AVISO: Pagamento 120999396966 não foi aprovado. Status: pending
+[2025-08-04 16:43:43] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120480939889"},"date_created":"2025-08-04T19:43:42Z","id":123468363545,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:43:43] -> Webhook recebido: {"resource":"120480939889","topic":"payment"}
+[2025-08-04 16:43:44] AVISO: Pagamento 120480939889 não foi aprovado. Status: pending
+[2025-08-04 16:44:21] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120480939889"},"date_created":"2025-08-04T19:43:42Z","id":123550059032,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:44:21] -> Webhook recebido: {"resource":"120480939889","topic":"payment"}
+[2025-08-04 16:44:22] Pagamento 120480939889 APROVADO.
+[2025-08-04 16:44:22] BD: Assinatura 18 marcada como ATIVA.
+[2025-08-04 16:44:22] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-04 16:44:23] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 16:44:24] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-04 16:55:26] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"121001716448"},"date_created":"2025-08-04T19:55:25Z","id":123550289132,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:55:26] -> Webhook recebido: {"resource":"121001716448","topic":"payment"}
+[2025-08-04 16:55:26] AVISO: Pagamento 121001716448 não foi aprovado. Status: pending
+[2025-08-04 16:56:21] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"121001716448"},"date_created":"2025-08-04T19:55:25Z","id":123550339846,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 16:56:21] -> Webhook recebido: {"resource":"121001716448","topic":"payment"}
+[2025-08-04 16:56:21] Pagamento 121001716448 APROVADO.
+[2025-08-04 16:56:21] BD: Assinatura 19 marcada como ATIVA.
+[2025-08-04 16:56:21] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-04 16:56:22] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 16:56:23] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-04 17:34:16] -> Webhook recebido: {"resource":"120487863005","topic":"payment"}
+[2025-08-04 17:34:16] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120487863005"},"date_created":"2025-08-04T20:34:15Z","id":123551396102,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 17:34:16] AVISO: Pagamento 120487863005 não foi aprovado. Status: pending
+[2025-08-04 17:36:05] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120487863005"},"date_created":"2025-08-04T20:34:15Z","id":123551434782,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 17:36:05] -> Webhook recebido: {"resource":"120487863005","topic":"payment"}
+[2025-08-04 17:36:05] Pagamento 120487863005 APROVADO.
+[2025-08-04 17:36:05] BD: Assinatura 20 marcada como ATIVA.
+[2025-08-04 17:36:05] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-04 17:36:06] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 17:36:07] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-04 20:16:16] -> Webhook recebido: {"resource":"121026053442","topic":"payment"}
+[2025-08-04 20:16:16] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"121026053442"},"date_created":"2025-08-04T23:16:15Z","id":123474452995,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 20:16:16] AVISO: Pagamento 121026053442 não foi aprovado. Status: pending
+[2025-08-04 20:17:09] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"121026053442"},"date_created":"2025-08-04T23:16:15Z","id":123474516589,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-04 20:17:09] -> Webhook recebido: {"resource":"121026053442","topic":"payment"}
+[2025-08-04 20:17:10] Pagamento 121026053442 APROVADO.
+[2025-08-04 20:17:10] BD: Assinatura 23 marcada como ATIVA.
+[2025-08-04 20:17:10] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-04 20:17:11] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-04 20:17:12] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-05 16:00:37] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120993193404"},"date_created":"2025-08-04T18:47:00Z","id":123494975543,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:00:37] -> Webhook recebido: {"resource":"120993193404","topic":"payment"}
+[2025-08-05 16:00:37] AVISO: Pagamento 120993193404 não foi aprovado. Status: cancelled
+[2025-08-05 16:41:42] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120999676624"},"date_created":"2025-08-04T19:39:33Z","id":123577695842,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:41:42] -> Webhook recebido: {"resource":"120999676624","topic":"payment"}
+[2025-08-05 16:41:43] AVISO: Pagamento 120999676624 não foi aprovado. Status: cancelled
+[2025-08-05 16:45:53] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120998683674"},"date_created":"2025-08-04T19:39:31Z","id":123496094333,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:45:53] -> Webhook recebido: {"resource":"120998683674","topic":"payment"}
+[2025-08-05 16:45:53] AVISO: Pagamento 120998683674 não foi aprovado. Status: cancelled
+[2025-08-05 16:46:27] -> Webhook recebido: {"resource":"120999368934","topic":"payment"}
+[2025-08-05 16:46:27] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120999368934"},"date_created":"2025-08-04T19:39:30Z","id":123577823146,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:46:27] AVISO: Pagamento 120999368934 não foi aprovado. Status: cancelled
+[2025-08-05 16:47:24] -> Webhook recebido: {"resource":"120481009351","topic":"payment"}
+[2025-08-05 16:47:24] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120481009351"},"date_created":"2025-08-04T19:39:36Z","id":123577825866,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:47:25] AVISO: Pagamento 120481009351 não foi aprovado. Status: cancelled
+[2025-08-05 16:48:04] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120999396966"},"date_created":"2025-08-04T19:39:38Z","id":123577902328,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:48:04] -> Webhook recebido: {"resource":"120999396966","topic":"payment"}
+[2025-08-05 16:48:04] AVISO: Pagamento 120999396966 não foi aprovado. Status: cancelled
+[2025-08-05 16:49:08] -> Webhook recebido: {"resource":"120480729563","topic":"payment"}
+[2025-08-05 16:49:08] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120480729563"},"date_created":"2025-08-04T19:39:34Z","id":123496174077,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:49:08] AVISO: Pagamento 120480729563 não foi aprovado. Status: cancelled
+[2025-08-05 16:49:41] -> Webhook recebido: {"resource":"120480729569","topic":"payment"}
+[2025-08-05 16:49:42] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120480729569"},"date_created":"2025-08-04T19:39:35Z","id":123496168813,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:49:42] AVISO: Pagamento 120480729569 não foi aprovado. Status: cancelled
+[2025-08-05 16:49:50] -> Webhook recebido: {"resource":"120480729571","topic":"payment"}
+[2025-08-05 16:49:50] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120480729571"},"date_created":"2025-08-04T19:39:37Z","id":123496157135,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 16:49:51] AVISO: Pagamento 120480729571 não foi aprovado. Status: cancelled
+[2025-08-05 17:40:44] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"121133743386"},"date_created":"2025-08-05T20:40:43Z","id":123579198266,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 17:40:44] -> Webhook recebido: {"resource":"121133743386","topic":"payment"}
+[2025-08-05 17:40:45] AVISO: Pagamento 121133743386 não foi aprovado. Status: pending
+[2025-08-05 17:41:08] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"121133743386"},"date_created":"2025-08-05T20:40:43Z","id":123497492673,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-05 17:41:08] -> Webhook recebido: {"resource":"121133743386","topic":"payment"}
+[2025-08-05 17:41:08] Pagamento 121133743386 APROVADO.
+[2025-08-05 17:41:08] BD: Assinatura 24 marcada como ATIVA.
+[2025-08-05 17:41:08] Tentando criar link para o grupo ID -1002741164645 para o utilizador ID 4
+[2025-08-05 17:41:09] SUCESSO: Link de convite criado para o chat ID -1002741164645
+[2025-08-05 17:41:10] SUCESSO: Mensagem com link enviada para o telegram_id 7090836468
+[2025-08-06 09:12:35] -> Webhook recebido: {"resource":"120688700167","topic":"payment"}
+[2025-08-06 09:12:35] -> Webhook recebido: {"action":"payment.created","api_version":"v1","data":{"id":"120688700167"},"date_created":"2025-08-06T12:12:34Z","id":123513786417,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-06 09:12:35] AVISO: Pagamento 120688700167 não foi aprovado. Status: pending
+[2025-08-06 09:13:14] -> Webhook recebido: {"action":"payment.updated","api_version":"v1","data":{"id":"120688700167"},"date_created":"2025-08-06T12:12:34Z","id":123513791473,"live_mode":true,"type":"payment","user_id":"629351454"}
+[2025-08-06 09:13:14] -> Webhook recebido: {"resource":"120688700167","topic":"payment"}
+[2025-08-06 09:13:14] Pagamento 120688700167 APROVADO.
+[2025-08-06 09:13:14] BD: Assinatura 25 marcada como ATIVA.
+[2025-08-06 09:13:14] FALHA: Não foi possível enviar o link. Dados em falta na base de dados: telegram_id do utilizador ou telegram_group_id do plano.

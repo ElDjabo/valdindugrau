@@ -1,0 +1,213 @@
+/* GERAL E VARIÁVEIS =================================== */
+:root {
+  --primary-color: #8A2BE2;
+  --primary-color-light: #a955f7;
+  --background-dark: #1A1A1D;
+  --text-light: #E1E1E6;
+  --text-secondary: #A8A8B3;
+  --red: #e92929;
+  --green: #49aa26;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  background: var(--background-dark) url("https://botble.com/intro/zelio/assets/imgs/landing-page/background.png") center/cover fixed;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-light);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--primary-color-light);
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    color: var(--text-secondary);
+    width: 100%;
+}
+footer a {
+    color: var(--white);
+    font-weight: 700;
+}
+
+/* CONTAINER DE AUTENTICAÇÃO */
+.auth-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 1rem;
+}
+
+.auth-header {
+  padding-bottom: 2rem;
+  width: 100%;
+  text-align: center;
+}
+.auth-header img {
+    max-width: 140px;
+}
+
+/* CAIXA DE LOGIN/REGISTO */
+.login-wrapper {
+  background: rgba(44, 44, 49, 0.8);
+  padding: 2.5rem 2rem;
+  border-radius: 1rem;
+  max-width: 420px;
+  width: 100%;
+  border: 1px solid rgba(68, 68, 68, 0.3);
+  animation: fadeIn 0.5s ease-out;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.login-wrapper h2 {
+  font-size: 1.8rem;
+  margin: 0 0 2.5rem;
+  text-align: center;
+  color: var(--text-light);
+  font-weight: normal;
+}
+
+/* FORMULÁRIO */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.input-group .icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--white);
+    z-index: 2;
+}
+
+.login-form input {
+  background: rgba(38, 38, 43, 0.7);
+  border: 1px solid rgba(85, 85, 85, 0.5);
+  color: var(--text-light);
+  padding: 1rem 1rem 1rem 4.5rem;
+  width: 100%;
+  height: 50px;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form input::placeholder {
+  color: rgba(168, 168, 179, 0.9);
+}
+
+.login-form input:focus {
+  border-color: var(--primary-color-light);
+  outline: none;
+  box-shadow: 0 0 5px rgba(138, 43, 226, 0.3);
+}
+
+.input-group.password-group input {
+    padding-right: 3.5rem;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 1.2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: var(--text-secondary);
+}
+
+.input-group.actions {
+    margin-top: 2rem;
+}
+
+.actions button {
+    width: 100%;
+    height: 55px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-color-light));
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    color: var(--white);
+}
+
+.actions button:hover {
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.3);
+}
+
+.register-link {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+.register-link a {
+    color: var(--primary-color-light);
+    font-weight: 600;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* MENSAGENS DE ERRO/SUCESSO */
+.error-message, .success-message {
+    padding: 0.8rem;
+    border-radius: 0.25rem;
+    margin: -1rem 0 1.5rem 0;
+    text-align: center;
+}
+.error-message {
+    color: #f7baba;
+    background: rgba(233, 41, 41, 0.1);
+    border: 1px solid var(--red);
+}
+.success-message {
+    color: #c2f7b6;
+    background: rgba(73, 170, 38, 0.1);
+    border: 1px solid var(--green);
+}

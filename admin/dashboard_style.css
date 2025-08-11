@@ -1,0 +1,203 @@
+/* GERAL E VARIÁVEIS =================================== */
+:root {
+  --primary-color: #8A2BE2;
+  --primary-color-light: #a955f7;
+  --background-dark: #1A1A1D;
+  --card-dark: #2C2C31;
+  --header-dark: #252528;
+  --text-light: #E1E1E6;
+  --text-secondary: #A8A8B3;
+  --red: #e92929;
+  --green: #49aa26;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background-dark) url("https://botble.com/intro/zelio/assets/imgs/landing-page/background.png") center/cover fixed;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-light);
+  min-height: 100vh;
+}
+
+h2 {
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--primary-color-light);
+}
+
+/* LAYOUT COM SIDEBAR =================================== */
+.admin-wrapper {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--background-dark);
+}
+
+.sidebar {
+    width: 260px;
+    background-color: var(--header-dark);
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s ease, padding 0.3s ease;
+    flex-shrink: 0;
+}
+
+.sidebar .logo-container {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar .logo-container img {
+    max-width: 140px;
+    height: auto;
+    transition: max-width 0.3s ease;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.sidebar-menu a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 0.9rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+    white-space: nowrap;
+}
+
+.sidebar-menu a:hover, .sidebar-menu a.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.sidebar-menu a i {
+    margin-right: 1rem;
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    text-align: center;
+}
+
+.main-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 260px);
+    transition: width 0.3s ease;
+}
+
+.main-header {
+    background-color: var(--card-dark);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #3a3a40;
+    flex-shrink: 0;
+}
+
+.sidebar-toggle {
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-secondary);
+}
+
+.button-logout {
+    background: var(--red);
+    color: var(--white);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.content {
+    padding: 2rem;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+/* ESTADO OCULTO DO SIDEBAR */
+.sidebar.collapsed {
+    width: 80px;
+    padding: 1.5rem 0.5rem;
+}
+.sidebar.collapsed .sidebar-menu span { display: none; }
+.sidebar.collapsed .logo-container img { max-width: 40px; }
+.sidebar.collapsed .sidebar-menu a i { margin-right: 0; }
+.sidebar.collapsed + .main-container { width: calc(100% - 80px); }
+
+
+/* ESTILOS DE CONTEÚDO (CARDS, GRÁFICOS, ETC) */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+.card {
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+.card h3 {
+    font-weight: normal;
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.card p {
+    font-size: 2rem;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+.card.total {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.chart-card {
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    margin-top: 2rem;
+}

@@ -1,0 +1,34 @@
+# Ativa o motor de reescrita de URLs
+RewriteEngine On
+
+# --- REGRAS PARA URLS AMIGÁVEIS ---
+
+# 1. Redireciona para adicionar a barra no final de diretórios
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.*)$ %{REQUEST_URI}/ [L,R=301]
+
+# 2. Remove a extensão .php dos arquivos
+# Ex: Transforma "dominio.com/painel.php" em "dominio.com/painel"
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^\.]+)/?$ $1.php [L]
+
+# --- PÁGINA PADRÃO ---
+
+# Define a ordem de arquivos a serem abertos ao acessar um diretório
+DirectoryIndex index.php
+
+# --- SEGURANÇA BÁSICA ---
+
+# 1. Impede que o próprio arquivo .htaccess seja acessado pelo navegador
+<Files .htaccess>
+    Require all denied
+</Files>
+
+# 2. Impede que seu arquivo de configuração seja acessado
+<Files config.php>
+    Require all denied
+</Files>
+
+# 3. Protege contra

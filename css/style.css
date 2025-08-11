@@ -1,0 +1,1171 @@
+/* GERAL =================================== */
+:root {
+    --primary-color: #8A2BE2;
+    --primary-color-light: #a955f7;
+    --background-dark: #1A1A1D;
+    --card-dark: #2C2C31;
+    --header-dark: #252528;
+    --text-light: #E1E1E6;
+    --text-secondary: #A8A8B3;
+    --red: #e92929;
+    --green: #49aa26;
+    --white: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --gold: #FFD700;
+    --silver: #C0C0C0;
+    --bronze: #CD7F32;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    background: var(--background-dark) url("https://botble.com/intro/zelio/assets/imgs/landing-page/background.png") center/cover fixed;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-light);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+}
+
+h2 {
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+    color: var(--text-light);
+    font-weight: normal;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary-color-light);
+}
+
+button,
+.button {
+    width: 100%;
+    height: 50px;
+    border: none;
+    color: var(--white);
+    background: var(--primary-color);
+    padding: 0 1rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.2s;
+    box-shadow: 0 2px 5px var(--shadow-color);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+button:hover,
+.button:hover {
+    background: var(--primary-color-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px var(--shadow-color);
+}
+
+.button.cancel {
+    background: var(--red);
+    width: auto;
+}
+
+.button.cancel:hover {
+    background: #c21a1a;
+}
+
+.button.secondary {
+    background-color: #6c757d;
+}
+
+.button.secondary:hover {
+    background-color: #5a6268;
+}
+
+a.button {
+    color: var(--white) !important;
+}
+
+/* HEADER */
+header {
+    background: var(--header-dark);
+    padding: 1rem 0;
+    border-bottom: 1px solid #333;
+}
+
+.header-content-wrapper {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+header .logo-link img {
+    max-width: 140px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.header-right-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    flex-grow: 1;
+    justify-content: flex-end;
+}
+
+.button.header-button {
+    height: 38px;
+    padding: 0 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 50px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.header-button .btn-text {
+    display: none;
+}
+
+/* PAINEL (CARDS, TABELAS, ETC) */
+#global-stats,
+#balance,
+#chart-section,
+#ranking-section,
+#transaction {
+    margin-top: 1.5rem;
+}
+
+.card {
+    background: var(--card-dark);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #3a3a40;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px var(--shadow-color);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-weight: normal;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.card p {
+    font-size: 1.8rem;
+    line-height: 2.2rem;
+    margin-top: 0.8rem;
+    font-weight: 500;
+}
+
+.card.total {
+    background: linear-gradient(45deg, var(--primary-color), #6a1b9a);
+    color: var(--white);
+    border: none;
+}
+
+.card.today p.positive {
+    color: var(--green);
+}
+
+.card.today p.negative {
+    color: var(--red);
+}
+
+.card h3 .fa-arrow-up {
+    color: var(--green);
+}
+
+.card h3 .fa-arrow-down {
+    color: var(--red);
+}
+
+#balance {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+#global-stats {
+    margin-bottom: 1.5rem;
+}
+
+.global-stats-card {
+    padding: 1.5rem;
+    text-align: center;
+    background: var(--card-dark);
+    border-radius: 0.5rem;
+}
+
+.global-stats-card h3 {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin: 0 0 0.5rem;
+}
+
+.global-stats-card p {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color-light);
+}
+
+/* RANKING */
+.ranking-title {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+#ranking-list.card {
+    padding: 0.8rem 0;
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+.ranking-ordered-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.ranking-item {
+    background: var(--card-dark);
+    border-radius: 0.5rem;
+    padding: 0.8rem 1rem;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    border-left: 5px solid transparent;
+}
+
+.ranking-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.ranking-position {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    min-width: 40px;
+}
+
+.ranking-position .medal {
+    font-size: 1.3rem;
+    margin-left: 0.3rem;
+}
+
+.ranking-name {
+    flex-grow: 1;
+    margin: 0 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.ranking-balance {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--primary-color-light);
+}
+
+.ranking-item:nth-child(1) {
+    border-left-color: var(--gold);
+}
+
+.ranking-item:nth-child(1) .ranking-position {
+    color: var(--gold);
+}
+
+.ranking-item:nth-child(2) {
+    border-left-color: var(--silver);
+}
+
+.ranking-item:nth-child(2) .ranking-position {
+    color: var(--silver);
+}
+
+.ranking-item:nth-child(3) {
+    border-left-color: var(--bronze);
+}
+
+.ranking-item:nth-child(3) .ranking-position {
+    color: var(--bronze);
+}
+
+.no-ranking {
+    text-align: center;
+    color: var(--text-secondary);
+    padding: 1.5rem 0;
+}
+
+.view-full-ranking-btn {
+    display: block;
+    width: fit-content;
+    margin: 1.2rem auto 0;
+    padding: 0.7rem 1.2rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 50px;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.view-full-ranking-btn:hover {
+    background-color: var(--primary-color-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* TABELA */
+.table-container {
+    overflow-x: auto;
+    box-shadow: 0 4px 15px var(--shadow-color);
+    border-radius: 0.5rem;
+}
+
+#data-table {
+    width: 100%;
+    border-spacing: 0 0.5rem;
+    color: var(--text-secondary);
+    min-width: 600px;
+}
+
+table th,
+table td {
+    padding: 0.8rem;
+    text-align: left;
+}
+
+table th {
+    background: rgba(0, 0, 0, 0.1);
+    font-weight: normal;
+    font-size: 0.9rem;
+}
+
+table tbody tr {
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+table tbody tr:hover {
+    opacity: 1;
+}
+
+table td {
+    background: var(--card-dark);
+    font-size: 0.95rem;
+}
+
+td.income {
+    color: var(--green);
+}
+
+td.expense {
+    color: var(--red);
+}
+
+.actions {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.remove-icon,
+.edit-icon {
+    cursor: pointer;
+    opacity: 0.7;
+    transition: all 0.2s;
+    font-size: 1.1rem;
+}
+
+.edit-icon {
+    margin-right: 10px;
+}
+
+.remove-icon:hover,
+.edit-icon:hover {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* FILTROS */
+#filter-container {
+    margin-bottom: 1.5rem;
+}
+
+#filter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#filter-form .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+}
+
+#filter-form .input-group label {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+#filter-form .input-group input,
+#filter-form .input-group select {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    background: var(--background-dark);
+    border: 1px solid #555;
+    border-radius: .5rem;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+#filter-form .actions {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    margin-top: 1rem;
+}
+
+#filter-form .actions .button {
+    width: 100%;
+}
+
+/* MODAL */
+.modal-overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 999;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal {
+    background: var(--card-dark);
+    padding: 2rem;
+    border-radius: .75rem;
+    width: min(95vw, 420px);
+}
+
+.modal h2 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.modal .input-group {
+    margin-bottom: 1rem;
+}
+
+.modal .input-group input,
+.modal .input-group select {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background: var(--background-dark);
+    border: 1px solid #555;
+    border-radius: 0.375rem;
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+.modal .input-group.actions {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.modal .input-group.actions .button.cancel {
+    height: 48px;
+    padding: 0 1.2rem;
+    color: var(--white);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 3rem 0 1.5rem;
+    color: var(--text-secondary);
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+/* MENU SUSPENSO (DROPDOWN) DO UTILIZADOR */
+.user-menu-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.user-menu-dropdown .dropdown-toggle {
+    background: var(--primary-color);
+    color: var(--white);
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    width: auto;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+}
+
+.user-menu-dropdown .dropdown-toggle:hover {
+    background: var(--primary-color-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.user-menu-dropdown .dropdown-toggle .fa-chevron-down {
+    font-size: 0.7rem;
+    transition: transform 0.3s ease;
+}
+
+.user-menu-dropdown .dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 120%;
+    background-color: var(--card-dark);
+    min-width: 180px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    border: 1px solid #444;
+}
+
+.user-menu-dropdown .dropdown-content a {
+    color: var(--text-secondary);
+    padding: 12px 15px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.user-menu-dropdown .dropdown-content a:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.user-menu-dropdown .dropdown-content a i {
+    width: 16px;
+    text-align: center;
+}
+
+.user-menu-dropdown.show .dropdown-content {
+    display: block;
+}
+
+.user-menu-dropdown.show .dropdown-toggle .fa-chevron-down {
+    transform: rotate(180deg);
+}
+
+/* ESTILOS PARA DROPDOWN DE NOTIFICAÇÕES */
+.notification-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.notification-dropdown #notifications-btn {
+    position: relative;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    font-size: 1rem;
+}
+
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--red);
+    color: var(--white);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--header-dark);
+}
+
+.notification-dropdown .dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 120%;
+    background-color: var(--card-dark);
+    min-width: 280px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    border: 1px solid #444;
+    padding: 0.5rem 0;
+}
+
+.notification-dropdown.show .dropdown-content {
+    display: block;
+}
+
+.notification-dropdown .dropdown-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.notification-dropdown .dropdown-content li,
+.notification-dropdown .dropdown-content a {
+    color: var(--text-secondary);
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    font-size: 0.9rem;
+}
+
+.notification-dropdown .dropdown-content a:hover,
+.notification-dropdown .dropdown-content li:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.notification-dropdown .dropdown-content .no-notifications {
+    text-align: center;
+    padding: 1rem;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+.notification-dropdown .dropdown-content #view-all-notifications-link,
+.notification-dropdown .dropdown-content #clear-notifications-link {
+    font-weight: bold;
+    text-align: center;
+    border-top: 1px solid #444;
+    margin-top: 0.5rem;
+    padding-top: 10px;
+}
+
+/* GRÁFICO */
+#chart-section .card {
+    padding: 1.5rem;
+}
+
+.apexcharts-tooltip {
+    background: #1A1A1D !important;
+    color: var(--text-light);
+    border: 1px solid #444 !important;
+}
+
+.apexcharts-tooltip .apexcharts-tooltip-title {
+    background: var(--header-dark) !important;
+    border-bottom: 1px solid #444 !important;
+}
+
+/* PAGINAÇÃO */
+#pagination-container {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pagination-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    background-color: var(--card-dark);
+    border: 1px solid #555;
+    color: var(--text-secondary);
+}
+
+.pagination-btn:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white);
+}
+
+.pagination-btn.active {
+    background-color: var(--primary-color-light);
+    border-color: var(--primary-color-light);
+    color: var(--white);
+    cursor: default;
+}
+
+/* MODO FOCO */
+#toggle-focus-mode {
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#toggle-focus-mode:hover {
+    color: var(--primary-color-light);
+    transform: scale(1.1);
+}
+
+#balance.focus-mode .card {
+    opacity: 0.4;
+    filter: blur(3px);
+    transition: all 0.4s ease;
+}
+
+#balance.focus-mode .card.today {
+    opacity: 1;
+    filter: none;
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* BOTÃO DE EXPORTAR */
+.button.export {
+    background-color: #0D6A52;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.button.export:hover {
+    background-color: #108a6a;
+}
+
+/* MEDIA QUERIES */
+@media (min-width: 576px) {
+    .header-content-wrapper {
+        gap: 2rem;
+    }
+
+    header .logo-link img {
+        max-width: 160px;
+    }
+
+    .header-button .btn-text {
+        display: inline;
+    }
+
+    .modal .input-group.actions {
+        flex-direction: row;
+    }
+
+    .modal .input-group.actions .button.cancel,
+    .modal .input-group.actions button {
+        width: auto;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        padding: 2rem 0;
+    }
+
+    h2 {
+        margin-top: 3.2rem;
+    }
+
+    .card p {
+        font-size: 2rem;
+        line-height: 2.5rem;
+    }
+
+    .global-stats-card p {
+        font-size: 2.8rem;
+    }
+
+    table th,
+    table td {
+        padding: 1rem;
+    }
+
+    #balance {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #filter-form {
+        flex-direction: row;
+        align-items: flex-end;
+        gap: 1rem;
+    }
+
+    #filter-form .actions {
+        flex-direction: row;
+        justify-content: flex-end;
+        margin-top: 0;
+    }
+
+    #filter-form .actions .button {
+        width: auto;
+    }
+}
+
+@media (min-width: 992px) {
+    #balance {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ÍCONE DA MOEDA NO HEADER */
+#header-hero-coins-balance .fa-coins {
+    color: var(--gold) !important;
+}
+
+/* MODAL DE NOTIFICAÇÃO */
+#notification-modal-overlay {
+    z-index: 1000;
+}
+
+#notification-modal {
+    text-align: center;
+}
+
+#notification-modal h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    margin-top: 0;
+}
+
+#notification-modal img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: none;
+}
+
+#notification-modal p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+#notification-modal .actions {
+    justify-content: center;
+}
+
+#notification-modal .actions .button {
+    width: auto;
+    flex-grow: 1;
+}
+
+/* CAMPO DE DATA E ÍCONE DE CALENDÁRIO */
+.modal input[type="date"] {
+    color-scheme: dark;
+    color: var(--text-light);
+}
+
+.modal input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+    opacity: 0.8;
+    transition: all 0.2s;
+}
+
+.modal input[type="date"]::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+/* =================================== */
+/* ESTILO PARA AVATAR NO RANKING DO PAINEL */
+/* =================================== */
+
+.ranking-item {
+    align-items: center; /* Garante alinhamento vertical */
+}
+
+.ranking-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Deixa a imagem redonda */
+    overflow: hidden;   /* Esconde as partes da imagem que saem do círculo */
+    margin-right: 15px; /* Espaço entre a foto e o nome */
+    flex-shrink: 0;     /* Impede que a imagem encolha */
+    border: 2px solid var(--primary-color-light);
+}
+
+.ranking-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+}
+
+/* Ajusta o nome para ocupar o espaço restante */
+.ranking-name {
+    flex-grow: 1;
+    margin: 0; /* Remove a margem anterior para alinhar com o avatar */
+}
+/* =================================== */
+/* ESTILO PARA NOTIFICAÇÕES (TOAST)    */
+/* =================================== */
+
+#toast-container {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--card-dark);
+    color: var(--text-light);
+    padding: 1rem 1.5rem;
+    border-radius: 0.5rem;
+    border-left: 5px solid var(--primary-color);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    
+    /* Efeito de transição */
+    transform: translateX(calc(100% + 2rem));
+    opacity: 0;
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+/* Estado visível da notificação */
+.toast.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.toast .toast-icon {
+    font-size: 1.5rem;
+}
+
+.toast .toast-body h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.toast .toast-body p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Variações de cor com base no tipo */
+.toast.success .toast-icon,
+.toast.success h4 {
+    color: var(--green);
+}
+.toast.success {
+    border-left-color: var(--green);
+}
+
+.toast.error .toast-icon,
+.toast.error h4 {
+    color: var(--red);
+}
+.toast.error {
+    border-left-color: var(--red);
+}
+/* Estilo para o Botão de Bónus Diário */
+#claim-bonus-btn {
+    background: linear-gradient(45deg, #FFD700, #FBB03B);
+    color: #333;
+    font-weight: bold;
+    border: 2px solid #FFF;
+    width: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+#claim-bonus-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+}
+/* =================================== */
+/* ESTILO PARA LINK NO RANKING DO PAINEL */
+/* =================================== */
+
+a.ranking-user-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none; /* Remove o sublinhado do link */
+    color: inherit; /* Faz o nome herdar a cor padrão do texto */
+    flex-grow: 1;
+}
+
+a.ranking-user-link .ranking-name {
+    transition: color 0.2s; /* Adiciona uma transição suave de cor */
+}
+
+a.ranking-user-link:hover .ranking-name {
+    color: var(--primary-color-light); /* Muda a cor do nome ao passar o rato */
+}
+/* =================================== */
+/* AJUSTES RESPONSIVOS PARA O RANKING    */
+/* =================================== */
+
+@media (max-width: 576px) {
+
+    .ranking-item {
+        padding: 0.6rem 0.8rem; /* Diminui o espaçamento interno */
+        flex-wrap: wrap; /* Permite que os itens quebrem a linha se necessário */
+    }
+
+    .ranking-avatar {
+        width: 35px; /* Diminui o tamanho da foto */
+        height: 35px;
+        margin-right: 10px; /* Diminui o espaço ao lado da foto */
+    }
+
+    .ranking-name {
+        font-size: 0.9rem; /* Diminui o tamanho do nome */
+        
+        /* Evita que nomes muito longos quebrem o layout */
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .ranking-balance {
+        font-size: 0.9rem; /* Diminui o tamanho do saldo */
+        margin-left: auto; /* Empurra o saldo para a direita */
+        padding-left: 10px;
+    }
+}
+/* ... (todo o seu código CSS existente) ... */
+
+/* Adicione este bloco no final do ficheiro */
+
+/* --- ESTILO PARA O MODAL DE CONFIRMAÇÃO --- */
+#confirmation-modal {
+    max-width: 420px;
+    text-align: center;
+}
+
+#confirmation-modal-title {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+
+#confirmation-modal-message {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin: 0 0 2rem 0;
+    font-size: 1.1rem;
+}
+
+#confirmation-modal .actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+#confirmation-modal .actions .button {
+    width: auto;
+    flex-grow: 1;
+}
+/* --- ESTILO CORRIGIDO PARA O BOTÃO DE INSTALAÇÃO DO PWA --- */
+#install-pwa-btn {
+    position: fixed;
+    bottom: 20px;
+    /* Centraliza o botão horizontalmente */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    /* Deixa o botão mais pequeno e discreto */
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    animation: bounceInUp 0.5s ease-out;
+}
+
+/* Animação de entrada do botão (pode manter a mesma) */
+@keyframes bounceInUp {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 100px); /* Ajustado para a nova centralização */
+    }
+    60% {
+        opacity: 1;
+        transform: translate(-50%, -20px);
+    }
+    80% {
+        transform: translate(-50%, 5px);
+    }
+    100% {
+        transform: translate(-50%, 0);
+    }
+}
